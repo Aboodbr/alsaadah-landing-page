@@ -154,3 +154,12 @@
             color: #f7f8f4;
             box-shadow: 0 8px 20px rgba(15, 76, 35, 0.2);
         }
+
+/* Product cards (products page): dark green card, light panel for the photo, gold accents */
+.products-grid .product-card{background:linear-gradient(160deg,#14532d,#0b3a1f)!important;border:1px solid rgba(201,164,92,.35)!important;border-radius:26px!important;box-shadow:0 18px 36px rgba(11,58,31,.25)!important}
+.products-grid .product-card .product-img-wrapper{margin:14px 14px 0;border-radius:20px!important;background:#e3eddb!important;height:200px!important}
+.products-grid .product-card .category-tag{background:transparent!important;border:0!important;padding:0!important;color:#e2c27d!important;font-size:.8rem}
+.products-grid .product-card .product-info h4{color:#fff!important}
+.products-grid .product-card .btn-details-custom{background:transparent!important;border:0!important;border-top:1px solid rgba(201,164,92,.35)!important;border-radius:0!important;color:#c9a45c!important;text-align:right;padding:12px 0 0!important}
+.products-grid .product-card:hover .btn-details-custom{background:transparent!important;box-shadow:none!important;color:#e2c27d!important}
+.products-grid .product-card:hover{border-color:#c9a45c!important}
