@@ -183,3 +183,19 @@
 .neo-category-content h3 span:after,.neo-category-content span span:after{content:none}
 /* Landscape category cards: the 4:3 ratio sets the height, so drop the old fixed min-heights */
 .neo-category,.neo-category-grid .neo-category{min-height:0}
+
+/* Category cards: title and link sit at the bottom on a dark green gradient behind the text only */
+.neo-category::after{content:none}
+.neo-category-content{padding:44px 20px 16px;background:linear-gradient(to top,rgba(6,32,14,.92) 0%,rgba(6,32,14,.78) 55%,rgba(6,32,14,0) 100%);transform:none}
+.neo-category-content h3{font-size:1.25rem;margin:0 0 4px}
+@media(max-width:760px){.neo-category-content{padding:32px 12px 12px}.neo-category-content h3{font-size:1.05rem}}
+
+/* Product cards (home): dark green card, light panel for the photo, gold accents */
+.neo-products .neo-product{background:linear-gradient(160deg,#14532d,#0b3a1f)!important;border:1px solid rgba(201,164,92,.35);box-shadow:0 18px 36px rgba(11,58,31,.25)}
+.neo-products .neo-product-media{margin:14px 14px 0;border-radius:20px;background:#e3eddb!important;overflow:hidden}
+.neo-products .neo-product-media:after{content:none!important}
+.neo-products .neo-product-badge{background:#c9a45c!important;color:#0b3a1f!important;font-weight:800}
+.neo-products .neo-product-cat{color:#e2c27d!important;font-weight:700}
+.neo-products .neo-product-info h3{color:#fff!important}
+.neo-products .neo-product-link{color:#c9a45c!important;border-top:1px solid rgba(201,164,92,.35)}
+.neo-products .neo-product-link i{background:#c9a45c!important;color:#0b3a1f!important;border-radius:50%}
