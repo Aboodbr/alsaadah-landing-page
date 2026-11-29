@@ -19,7 +19,7 @@ $featured_products = $pdo->query("SELECT p.*, c.name_ar as cat_ar, c.name_en as 
 <link rel="stylesheet" href="assets/css/styles.css">
 <link rel="stylesheet" href="assets/css/index.css">
 <link rel="stylesheet" href="assets/css/jar-background.css">
-<style>.hero-slider,.hero-slider .slider-container,.hero-slider .slide{height:620px!important;min-height:0!important}</style></head>
+</head>
 <body>
 <?php $current_page = 'home'; include 'header.php'; ?>
 <main>
